@@ -1,7 +1,7 @@
 <img align="top" height="270" width="1000" src="https://repository-images.githubusercontent.com/588181932/e36ec678-7984-4cdd-8e4c-a3932772ff8e" alt="Banner" />
 
 <h1 align="center">Hi 👋, I'm Aditya</h1>
-<h3 align="center">Assistant System Engineer @ TCS | Software Developer | AWS Certified Cloud Practitioner | AI/ML Enthusiast</h3>
+<h3 align="center">Assistant System Engineer @ TCS | Software Developer | AWS Certified Developer | AI/ML Enthusiast</h3>
 
 <p align="center">
   <a href="https://aditya-portfolio-ase.netlify.app/" target="_blank">
@@ -35,9 +35,9 @@
 
 - 💼 Working as an **Assistant System Engineer** at **Tata Consultancy Services (TCS)** in Bengaluru, India
 - 🎓 **B.Tech in Computer Science & Engineering** graduate from **IERT Prayagraj** (`CGPA: 8.27`)
-- ☁️ **AWS Certified Cloud Practitioner** & **Claude Certified Developer**
+- ☁️ **AWS Certified Developer Associate & Cloud Practitioner** & **Claude Certified Developer**
 - 🏆 **2x GATE CS & IT Qualified** (`2025 & 2026 • Score: 452`) & **400+ DSA problems** solved across LeetCode, GFG & HackerRank
-- 🚀 Building full-stack web apps (**MERN / Django**), **AWS** cloud architectures, and **AI/LLM & Computer Vision** solutions
+- 🚀 Building full-stack web apps (**MERN / Django**), **AWS** cloud architectures, and **AI/LLM** solutions
 - 🌐 Explore my interactive portfolio: **[aditya-portfolio-ase.netlify.app](https://aditya-portfolio-ase.netlify.app/)**
 - 📫 Reach me at: **[smppsaditya@gmail.com](mailto:smppsaditya@gmail.com)**
 <br clear="right"/>
@@ -71,7 +71,8 @@
 ---
 ## 🏆 Certifications & Achievements
 
-- ☁️ **AWS Certified Cloud Practitioner**
+- ☁️ **AWS Certified Developer Associate (DVA-C02)**
+- ☁️ **AWS Certified Cloud Practitioner (CLF-C02)**
 - 🎓 **GATE CSE 2026 Qualified** – Score: 452
 - 🤖 **Claude Certified Developer Credentials**
 - ☕ **Java Foundation Certification** – Infosys Springboard
